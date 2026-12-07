@@ -124,3 +124,12 @@ Two files to submit, for a total of 20 marks:
 Every answer in Part B must quote a number that you computed yourself; an answer with no number
 scores at most half the marks for that question. Word limits are limits. You may use AI assistants,
 and you write your own code.
+
+## 7. References
+
+1. Liu, D. et al. Integrative molecular and clinical modeling of clinical outcomes to PD1 blockade in patients with metastatic melanoma. Nat. Med. 25, 1916–1927 (2019).
+2. Kaabachi, B. et al. A scoping review of privacy and utility metrics in medical synthetic data. Npj Digit. Med. 8, 60 (2025).
+3. Xianglin Li, D. Gaussian Copula Model. in Encyclopedia of Quantitative Finance (John Wiley & Sons, Ltd, 2010). doi:10.1002/9780470061602.eqf10031.
+4. Nowok, B., Raab, G. M. & Dibben, C. synthpop: Bespoke Creation of Synthetic Data in R. J. Stat. Softw. 74, 1–26 (2016).
+5. Xu, L., Skoularidou, M., Cuesta-Infante, A. & Veeramachaneni, K. Modeling Tabular data using Conditional GAN. in Advances in Neural Information Processing Systems vol. 32 (Curran Associates, Inc., 2019).
+6. Shi, J. et al. TabDiff: a Mixed-type Diffusion Model for Tabular Data Generation. Preprint at https://doi.org/10.48550/arXiv.2410.20626 (2025).

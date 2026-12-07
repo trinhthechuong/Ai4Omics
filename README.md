@@ -33,7 +33,7 @@ git clone https://github.com/trinhthechuong/Ai4Omics.git
 data/D1.csv to data/D5.csv         five datasets, 121 patients each
 data/mhc_gene_sets.csv             the 8 MHC class I and 13 MHC class II genes
 QUESTIONS.pdf                      the assignment, for reading
-QUESTIONS.docx                     the same assignment; type your answers here and submit it
+QUESTIONS.docx                     the same assignment; type your answers here, then covert it to a PDF file and submit this PDF version.
 ```
 
 **D2 is the real cohort of Liu et al.** The other four files are synthetic copies, each produced by a
@@ -117,9 +117,8 @@ This repository contains two copies of the assignment: `QUESTIONS.pdf` for readi
 
 Two files to submit, for a total of 20 marks:
 
-1. `QUESTIONS.docx` with every answer box completed.
-2. Your Jupyter notebook, exported as PDF or HTML, containing the analyzes and figures of Part B and
-   running from start to finish.
+1. `QUESTIONS.docx`, with every answer box completed, exported as PDF. Submit the PDF, not the Word file.
+2. Your Jupyter notebook, exported as PDF or HTML, containing the analyzes and figures of Part B and running from start to finish.
 
 Every answer in Part B must quote a number that you computed yourself; an answer with no number
 scores at most half the marks for that question. Word limits are limits. You may use AI assistants,
